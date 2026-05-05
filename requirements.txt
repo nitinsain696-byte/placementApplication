@@ -1,0 +1,4 @@
+Flask
+SQLAlchemy
+Jinja2
+gunicorn
